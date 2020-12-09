@@ -46,9 +46,9 @@
 
 - These are both great feats that are super flavorful for characters and I’m happy to have players use. But not together.
 
-Take avg hitpoints per level (our normal)
+**Take avg hitpoints per level (our normal)**
 
-“I know a guy” rule
+**“I know a guy” rule**
 
 - When facing a problem a pc may declare - “I know a guy” who would be helpful in the current situation
 
