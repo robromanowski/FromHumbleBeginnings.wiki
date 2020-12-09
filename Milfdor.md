@@ -1,3 +1,3 @@
 destroyer
 
-![milfdor](https://i.imgur.com/35egTJw.jpeg)
+![milfdor](https://raw.githubusercontent.com/robromanowski/FromHumbleBeginnings/main/milfdor.jpg)
