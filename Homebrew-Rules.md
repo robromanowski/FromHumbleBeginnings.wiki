@@ -1,3 +1,5 @@
+## General Rules
+
 **For Combat:**
 
 **Damage on crits**- no extra dice but damage is maxed out
