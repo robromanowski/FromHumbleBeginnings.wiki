@@ -1,11 +1,11 @@
 
 # Core Info
-Chaotic Good/Neutral (no motivation to break major laws)
-22
-5’8”
-140 lbs
-Maroon Tiefling
-Bloodline of Dispater
+* Chaotic Good/Neutral (no motivation to break major laws)
+* 22
+* 5’8”
+* 140 lbs
+* Maroon Tiefling
+* Bloodline of Dispater
 
 
 # Backstory
