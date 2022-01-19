@@ -80,6 +80,7 @@ Asmodeus god of tyranny|Lawful Evil|Trickery|Three triangles in tight formation|
 Raven Queen goddess of death|Neutral Evil|Death and Grave|Raven head in profile|The Wastes|Kenku
 Gruumsh god of destruction|Chaotic Evil|War|Triangular eye|The Dunes|Orcs
 
+# Detailed History
 For reasons lost to history, the nine deities retreated from Hageri, and are believed to be living in the Astral Realm. Most of them still maintain churches of some size on Hageri, although some of the churches are banned or looked down upon within certain regions.
 
 ***
