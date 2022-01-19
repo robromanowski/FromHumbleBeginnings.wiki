@@ -31,7 +31,7 @@ Jimmy:|The primary religion revolves around the 'Mt. Mood'; but since the crater
 Rob:|Whatever the glowing rock is plays a pretty big part in religious activities. There is a noticable effect where if you have it in your posession it seems like a catalyst to religious communication/acts like a holy symbol. Instead of holding it you would break it open and you huff in the powder/steam.|If you're non-magically abled person; using the powder will give you a short burst of magical ability but for a cost. Not physically healthy.
 Matt:|Major deities of 'Mt. Mood' all brought a landmark to the continent. The sect that has come from the crater say that the man-made ones and the crater come from the underground deities.|One of the so-called man-made landmarks was flooded recently.
 
-## History:
+## History: Worldbuilding
 
 _Legends, important events, wars, political impact, country's formation, notable 'villans', notable 'heros', important families_
 
