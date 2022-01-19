@@ -1,4 +1,4 @@
-### Continent: Hageri
+## Continent: Hageri
 
 _Physical features, notable landmarks, climate, demographics, commerce, history, lore, legends_
 
@@ -9,7 +9,7 @@ Jimmy:|Split biomes with kingdoms along biome lines. At least one kingdom has a 
 Rob:|Giant crater on the continent somewhere. Ents exist. One area (middle of the biomes) has pretty nuts weather/drastic changes. Cliche evil mountain volcano exists somewhere. Glowing rock in some rocks/ore veins - which is a mystery.|Glowing rock probably originates from the crater where it gives off a certain arcane aura. The evil mountain peak is always shrouded and local legend says no one has ever summited it. and it plays an important role in religions across the land, but with different interpretations.
 Matt:|Major landmarks, either natural or manmade, that draws people for visitation/trade/etc. People move accross the land due to these features. Underground city system that has its own transit that is more dangerous but faster. Underground in general is more dangerous.| Underground stuff - somethings can only be found underground, either because they are illegal or because the resources only exists underground.
 
-### Country: The Wilds
+## Country: The Wilds
 
 _Politics, rulers, commerce, demographics, size, neighbors, relations, social norms, legends, lore_
 
@@ -20,7 +20,7 @@ Jimmy:|Always lead by strong man - which has lead to frequent coups. Very distin
 Rob:|A trusted advisor who has been static for a fairly long time. The advisor is a pair of siamese twins who are seen to be revered because of how rare that is. Two heads.|The pair of twins wear a shared ceremonial hat that forms a triangle with their heads at a base
 Matt:|Commerce that comes out is tech focused. Demographic is pretty widespread - anyone who is willing to work is welcome. Social mobility through abiliy.|Doogles born with innate magical ability are a big deal beacause there is a substantial jump of position for the child and family.
 
-### Pantheon: The Natural Pantheon
+## Pantheon: The Natural Pantheon
 
 _Number of gods, major vs minor, domains, conflicts, popularity, shared among countries/regions/races, real/impactful/physical presense_
 
@@ -31,7 +31,7 @@ Jimmy:|The primary religion revolves around the 'Mt. Mood'; but since the crater
 Rob:|Whatever the glowing rock is plays a pretty big part in religious activities. There is a noticable effect where if you have it in your posession it seems like a catalyst to religious communication/acts like a holy symbol. Instead of holding it you would break it open and you huff in the powder/steam.|If you're non-magically abled person; using the powder will give you a short burst of magical ability but for a cost. Not physically healthy.
 Matt:|Major deities of 'Mt. Mood' all brought a landmark to the continent. The sect that has come from the crater say that the man-made ones and the crater come from the underground deities.|One of the so-called man-made landmarks was flooded recently.
 
-### History:
+## History:
 
 _Legends, important events, wars, political impact, country's formation, notable 'villans', notable 'heros', important families_
 
@@ -42,7 +42,7 @@ Nived:|The magical crater rocks are dealt underhandedly in the underground. Ther
 Jimmy:|This country was originally a peaceful country; but after the crater was discovered a certain eliete group capitalized on the opportunity and shifted the political and cultural climate. This is called The Great Cavilty(?).|There are so many narratives about the crater that everyone assumes that no one knows what caused it; but there is someone who knows the answer.
 Rob:|There is either one or a couple sources of text that are now badly damaged and are stored in secret - These texts depict a time before the known world that looks more advanced but no one knows how or where this time existed.|The crater is in the text. But it didn't used to exist. But it has the crater. huh?
 
-### Region: The Lost Coast
+## Region: The Lost Coast
 
 _Location within country, notable leaders, landmarks, climate, products, commerce_
 
@@ -53,7 +53,7 @@ Matt:|Wealthy figure; lady; started to establish plots through wonderous coastal
 Kyle:|Wealthy lady is trying to import magic ore from the crater to boost interest in her resort. She is currently hiring ships to bring this ore back and forth. Ore possibly has to be kept at a certain temperature or has other properties that make it difficult to travel. Once processed it has a relatively short shelf life; but before it's processed it's hard to travel with.|Some people in the region are very excited about the sacred powder; which they otherwise have had very little access to; but others see it as heresy; generally worshiping other gods that are not related to the crater.
 Jimmy:|Jungle has remained relatively untamed; the deeper you go; the wilder it is. Commerce is handled by a trading guild; which maintains most of the power; but are increasingly threatened by improving shipping ships as they navigate the whirpools.|The trading guild has been researching ways to make the sea travel harder by magically strengthering the whirlpools. While the ships are bringing mages secretly from the trading guild to calm the whirpools; but charging a heafty price for their services
 
-### Town: Blufmouth
+## Town: Blufmouth
 
 _Size, location, importance, draw, demographics, opinion of outsiders, why an adventurer might be there, notable people_
 
@@ -80,7 +80,7 @@ Asmodeus god of tyranny|Lawful Evil|Trickery|Three triangles in tight formation|
 Raven Queen goddess of death|Neutral Evil|Death and Grave|Raven head in profile|The Wastes|Kenku
 Gruumsh god of destruction|Chaotic Evil|War|Triangular eye|The Dunes|Orcs
 
-# Detailed History
+## Detailed History
 For reasons lost to history, the nine deities retreated from Hageri, and are believed to be living in the Astral Realm. Most of them still maintain churches of some size on Hageri, although some of the churches are banned or looked down upon within certain regions.
 
 ***
