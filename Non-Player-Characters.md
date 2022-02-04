@@ -1,0 +1,25 @@
+## Fiona Bossuet Du Lien, Lord of the Lost Coast
+Fiona rules over The Lost Coast, Road’s End, and the Du Lien house. She is tall for a Triton, standing at five feet, and has an athletic build. She is very intelligent and analytic, and the Du Lien House has done well under her rule. She has worked to weaken the whirlpools around The Lost Coast, which has paved the way for greater ship traffic to and from the region. She has also worked to increase accessibility to the coast, culminating in a railroad through the southern wilds in order to allow a better connection between The Lost Coast and the rest of the kingdom.  
+  
+She hired the party in order to handle a dispute that broke out between the Trader’s Guild and Ia Kharashvilli, and continued to employ their services for a variety of tasks, including hunting down the Ebony Needles and stopping a plot to destroy the railroad while it was in construction.
+
+## Ia Kharaishvili
+A short and lean goblin female who has been recently buying up property along the shore in many towns within The Lost Coast, and building large inns, restaurants, and the like in a bid to make a series of resorts. She has been mainly working with the Seafarer’s Guild, but that has been out of convenience over any sort of loyalty. The Trader’s Guild has started to buy up similar properties, and in multiple instances they have been at each other’s throats. The last and most drawn out confrontation was in Blufmouth, where she and the Trader’s Guild both claimed the same land. This dispute was handled by the party and found in her favor, generally putting the party in her good graces.  
+  
+Her most ambitious project has been to get God Dust available for her resort guests, which has proven tricky, mainly due to its difficulty in transport. She funded an expedition into the woods to find a suitable rail trail, which should make transport significantly easier, both for God Dust and her guests.
+
+## Sir Petra Du Lien
+A minor noble of the Du Lien house. He was the regent of Blufmouth and is Fiona's younger cousin. He is interested in furthering his own place within the house, but is not the brightest, nor most liked member of his house. The party exposed his part in a fraudulent transaction, which has put him on the very fringes of his house, with no political sway or power at the moment.
+
+## Sir Alban Du Lien
+A minor noble of the Du Lien house. He is relatively well liked and is currently serving as a commander in the army. The party saved him from a kidnapping and paid his ransom, endearing themselves to him. He has an apartment in Road's End above InnSomnia that is open for the party's use.
+
+## Sekhar Avata-Sokichi of Obleea, Ruler of The Wilds, King on the Emerald Throne
+King Sekhar is the current ruler of The Wilds. He came to power five years prior, when his house overthrew the previous king, who was from House Margraven. Generally, the previous king was seen as a brute and even a bit mad by the end of this term, becoming obsessed with trying to divine the future and reach out to the 'old gods'. Most were happy to see Sekhar take the throne, if not for his own qualities, then because he replaced someone who everyone saw becoming a problem. Sekhar is a more balanced and measured ruler, and has slowed the continuous push for more land by The Wilds, opting for some more improvements within the Kingdom, especially the expansion of the steam rails.  
+  
+Sekhar is a bit over average in terms of height, and very physically imposing, with wide shoulders and arms that resemble tree trunks. His skin is a dark brown and he has black dreadlocks, often left to flow down to his shoulders. Depending on the situation he is either seen in deep forest-green robes with gold trim, or wearing brilliantly shiny and adorned plate armor featuring the crests of his house and the kingdom.
+
+## Advisors to the Emerald Throne, the Royal Chancellor Twins of Past and Future
+Commonly referred to as The Chancellor Twins, they are, arguably, the most important political figure within The Wilds. They rose to prominence after the war that brought The Wilds freedom, and have remained in a position of political power since. Kings have come and gone with relative frequency in The Wilds, averaging about 10 years to their reign, but The Chancellor Twins have advised each and every ruler for the last 200 years.  
+  
+The Chancellor Twins are a pair of female Siamese twins, who appear tall and slender, with jet black hair and pale white skin. They are always seen in formal court robes featuring the crest of the kingdom and deep green and bright gold fabrics. They are also always seen wearing a very ornamental mask which connects their faces and connects up to a third face that sits above their two faces, forming a triangle. All three masks are primarily gold with painted attributes in deep green. Very few have seen their true face, or even enough of them to know their race.
